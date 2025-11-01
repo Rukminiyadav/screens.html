@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+  }
+  .container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  } 
+  header {
+    text-align: center;
+  }
+  header h1 {
+    margin: 0;
+    color: #2e7d32;
+  }
+  header p {
+    font-size: 20px;
+    color: #757575;
+  }
+  form {
+    margin-top: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  .form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+  }
+  label {
+    font-weight:200;
+    margin-right: 10px;
+    width: 45%;
+      }
+  input {
+    width: 45%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  input:focus {
+    border-color: #2e7d32;
+  }
+  .form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+  }
+  button.approve {
+    background-color: #2e7d32;
+  }
+  
+  button.edit {
+    background-color: #fbc02d;
+  }
+
+  button.previous,
+  button.next {
+    background-color: #2e7d32;
+    border-radius: 20%;
+  }
